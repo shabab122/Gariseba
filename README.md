@@ -307,24 +307,6 @@ Set `CLAMAV_HOST` and `CLAMAV_PORT` to enable scanning, and keep the daemon priv
 
 ---
 
-## Version History and Feature Guide
-
-| Version | Highlights |
-| --- | --- |
-| **2.8** | Bill payment status, appointment booking, customer accounts and service history |
-| **2.7** | Downloadable PDF bills, customer ratings and feedback, consented SMS updates |
-| **2.6** | Technician sign-in, estimated arrival time, email delivery lookup |
-| **2.5** | Technician workload panel, queue sorting, report charts |
-| **2.4** | Queue filter by technician, assignment history, customer name/phone search |
-| **2.3** | Technician assignment, consented email updates, reports and CSV |
-| **2.2** | Saved queue filters and page, new-request alerts, owner OpenAI connection test |
-
-### Release verification
-
-Version 2.8 passed 68 automated tests on temporary real MongoDB databases, a production build, and desktop/mobile browser checks. Version 2.7 passed 55 tests. The production dependency audit reported no known advisories at verification. Provider responses in tests are simulated with synthetic credentials; live AI, email and SMS delivery must be tested with your own accounts. No real payments, calendar invitations, paid SMS or customer messages were sent.
-
----
-
 ## API Overview
 
 The browser gets a session cookie and a CSRF token from `GET /api/bootstrap`, then sends the token in `X-CSRF-Token` on state changes. Requests go to the same origin as the page.
